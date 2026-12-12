@@ -1,0 +1,8 @@
+feature,raw_min_expected,raw_assumption_pass,grouped_chi2,grouped_dof,grouped_p,grouped_min_expected,grouped_assumption_pass
+Month,28.3,True,376.2798,9,1.566845182122921e-75,28.3,True
+VisitorType,12.66,True,130.6676,2,4.2255708283129954e-29,12.66,True
+Weekend,446.95,True,9.2048,1,0.002413809785581609,446.95,True
+OperatingSystems,0.94,False,73.1601,4,4.880258864815103e-15,16.73,True
+Browser,0.16,False,6.486,4,0.1656749138527213,72.69,True
+Region,49.71,True,9.6794,8,0.28825622872931483,49.71,True
+TrafficType,0.16,False,329.8109,10,7.617198233802285e-65,38.61,True
