@@ -144,9 +144,9 @@ The tuned Random Forest is our selected model: test F1=0.6794, recall=0.7932 and
 ![11. Confusion-matrix small multiples](figures/11_all_models_confusion_matrices.png)
 
 - **What it does:** Count the four possible prediction outcomes: correct no-purchase, correct purchase, false alarm and missed purchase.
-- **What ours shows:** For tuned Random Forest on the test set, 303 buyers were found and 79 buyers were missed. It also made 207 false purchase alarms and correctly rejected 1,852 non-buyers.
-- **How to read it:** Use the actual and predicted axis labels to locate each cell. The diagonal cells are correct predictions; the other two cells are the mistakes. Compare the same cell across model panels.
-- **Conclusion:** The selected model catches most buyers, but its false alarms matter if acting on a prediction has a cost.
+- **What ours shows:** In the bottom-right tuned Random Forest panel, the cells read 1,852 (actual No, predicted No), 207 (actual No, predicted Yes), 79 (actual Yes, predicted No) and 303 (actual Yes, predicted Yes). These add to 2,441 test sessions.
+- **How to read it:** Rows show what really happened; columns show the prediction. The top-right 207 are non-buyers incorrectly called buyers; the bottom-left 79 are buyers incorrectly called non-buyers.
+- **Conclusion:** If a store sends a paid coupon or uses staff time for every session predicted as a buyer, it would also spend resources on those 207 non-buyers. The 79 missed buyers would not receive that action.
 
 ### Figure 12. Best-model evaluation
 
